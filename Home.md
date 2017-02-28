@@ -1,6 +1,5 @@
 ![](http://31.220.18.70/_projetos/_screenshots/guloso1.png)
 ![](http://31.220.18.70/_projetos/_screenshots/guloso2.png)
-![](http://31.220.18.70/_projetos/_screenshots/guloso3.png)
 ![](http://31.220.18.70/_projetos/_screenshots/guloso4.png)
 ![](http://31.220.18.70/_projetos/_screenshots/guloso5.png)
 ![](http://31.220.18.70/_projetos/_screenshots/guloso6.png)
