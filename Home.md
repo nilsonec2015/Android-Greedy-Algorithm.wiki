@@ -3,7 +3,7 @@ Esta é uma implementação do algoritmo guloso feita em Android feita em 2014. 
 No primeiro momento, define-se o número de máquinas a trabalhar
 ![](http://31.220.18.70/_projetos/_screenshots/guloso1.png)
 
-Segundo, define-se quais máquinas trabalharão em determinados trabalhos, qual operação cada uma fará e quanto tempo cada uma leva realizar cada operação
+Segundo, define-se quais máquinas trabalharão em determinados trabalhos, qual operação cada uma fará e quanto tempo cada uma leva para realizar cada operação
 ![](http://31.220.18.70/_projetos/_screenshots/guloso2.png)
 
 Ao executar, o console da IDE mostra os cálculos passo a passo
